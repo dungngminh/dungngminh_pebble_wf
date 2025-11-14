@@ -1,6 +1,6 @@
 {
-  "name": "example-wf",
-  "author": "MakeAwesomeHappen",
+  "name": "dungngminh-wf",
+  "author": "dungngminh",
   "version": "1.0.0",
   "keywords": [
     "pebble-app"
@@ -8,7 +8,7 @@
   "private": true,
   "dependencies": {},
   "pebble": {
-    "displayName": "Sample Watchface",
+    "displayName": "dungming's watchface",
     "uuid": "1f46b88c-e65e-4855-aff1-2744ee8677ac",
     "sdkVersion": "3",
     "enableMultiJS": true,
